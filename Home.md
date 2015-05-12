@@ -1,7 +1,7 @@
-Tools and sample code for authenticating to Google Mail with OAuth2.
+This project contains sample code for using OAuth 2.0 with Gmail. The code here focuses on using OAuth credentials to connect to Gmail. There is much more sample code available, including examples of obtaining and authorizing OAuth credentials, in the [Google APIs Client Libraries](https://developers.google.com/accounts/docs/OAuth2#libraries).
 
-The specification is available [here](http://code.google.com/apis/gmail/oauth/protocol.html).
+[OAuth2DotPyRunThrough](OAuth2DotPyRunThrough.md) gives a quick run through of using the Python sample code to generate and authorize OAuth 2.0 credentials, and to use them to connect to Gmail.
 
-Instructions for using the sample code and libraries is available on the [wiki](Overview.md). Code can be browsed under the [Source](http://code.google.com/p/google-mail-oauth2-tools/source/browse/trunk) tab.
+[JavaSampleCode](JavaSampleCode.md) describes the Java sample code for connecting to Gmail with OAuth 2.0 credentials.
 
-The discussion forum is [google-mail-oauth2-tools@googlegroups.com](https://groups.google.com/group/google-mail-oauth2-tools).
+[PhpSampleCode](PhpSampleCode.md) describes the PHP sample code for connecting to Gmail with OAuth 2.0 credentials.
