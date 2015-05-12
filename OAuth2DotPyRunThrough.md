@@ -2,7 +2,7 @@
 
 `oauth2.py` is a script and library to help developers implement and debug OAuth2 support in Python. Even if you're not programming in Python, the script can be used as a standalone utility for generating and authorizing OAuth tokens, and for generating OAuth2 authentication strings from OAuth tokens.
 
-You can [download](http://google-mail-oauth2-tools.googlecode.com/svn/trunk/python/oauth2.py) `oauth2.py` from the source repository on the web, or [checkout](http://code.google.com/p/google-mail-oauth2-tools/source/checkout) the repository with SVN. You will also need to have Python version 2.4 or greater installed on your system; it can be downloaded from the [python.org download site](http://python.org/download/).
+You can [download](https://raw.githubusercontent.com/google/gmail-oauth2-tools/master/python/oauth2.py) `oauth2.py` from the source repository on the web, or checkout the repository. You will also need to have Python version 2.4 or greater installed on your system; it can be downloaded from the [python.org download site](http://python.org/download/).
 
 Throughout the tutorial we'll use the hypothetical user `xoauth@gmail.com`. During testing you should substitute your own Gmail address, and in production this would be the Gmail address of your users.
 
