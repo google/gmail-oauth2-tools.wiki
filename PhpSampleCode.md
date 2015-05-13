@@ -2,7 +2,7 @@
 
 The PHP sample code is available for browsing in the [repository](https://github.com/google/gmail-oauth2-tools/tree/master/php), and can also be downloaded in a [ZIP file](https://github.com/google/gmail-oauth2-tools/blob/downloads/oauth2-php-samples-20120905.zip?raw=true).
 
-Using this sample code requires that you already have an OAuth 2.0 access token. To authorize an access token from a PHP application, use the [Google APIs Client Library for PHP](http://code.google.com/p/google-api-php-client/wiki/OAuth2). For testing, you can acquire an access token with [[oauth2.py|OAuth2DotPyRunThrough]].
+Using this sample code requires that you already have an OAuth 2.0 access token. To authorize an access token from a PHP application, use the [Google APIs Client Library for PHP](https://github.com/google/google-api-php-client). For testing, you can acquire an access token with [[oauth2.py|OAuth2DotPyRunThrough]].
 
 ## Libraries ##
 The download ZIP file contains a copy of the Zend framework libraries. Alternatively, you can download the Zend framework from

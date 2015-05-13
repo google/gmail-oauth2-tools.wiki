@@ -45,7 +45,7 @@ Access Token Expiration Seconds: 3600
 $
 ```
 
-Copy the refresh token and access token somewhere, as you'll want to use them for your testing. The refresh token can be used over and over again until it is revoked. The access token expires in one hour. To view or revoke your OAuth tokens, visit this [Google Accounts page](https://www.google.com/accounts/IssuedAuthSubTokens). You can also generate a new set of tokens at any time by repeating the above steps.
+Copy the refresh token and access token somewhere, as you'll want to use them for your testing. The refresh token can be used over and over again until it is revoked. The access token expires in one hour. To view or revoke your OAuth tokens, visit this [Google Accounts page](https://security.google.com/settings/security/permissions). You can also generate a new set of tokens at any time by repeating the above steps.
 
 ## Generating an OAuth2 Authentication String ##
 
