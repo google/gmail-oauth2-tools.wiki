@@ -35,4 +35,4 @@ Execute `ant run` to run the sample application with the parameters you specifie
 
 ## Exploring the sample code ##
 
-The high-level sample code is in [OAuth2Authenticator.java](http://code.google.com/p/google-mail-oauth2-tools/source/browse/trunk/java/com/google/code/samples/oauth2/OAuth2Authenticator.java). The two important methods are `initialize` and `connectToImap`. `initialize` installs a SaslClient provider of the XOAUTH2 mechanism; it needs to be called once before any calls to `connectToImap`.  `connectToImap` can be called to open new IMAP connections and authenticate to them with XOAUTH2.
+The high-level sample code is in [OAuth2Authenticator.java](https://github.com/google/gmail-oauth2-tools/blob/master/java/com/google/code/samples/oauth2/OAuth2Authenticator.java). The two important methods are `initialize` and `connectToImap`. `initialize` installs a SaslClient provider of the XOAUTH2 mechanism; it needs to be called once before any calls to `connectToImap`.  `connectToImap` can be called to open new IMAP connections and authenticate to them with XOAUTH2.
