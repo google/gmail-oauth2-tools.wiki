@@ -1,6 +1,6 @@
 # Using the PHP sample code #
 
-The PHP sample code is available for browsing in the [repository](http://code.google.com/p/google-mail-oauth2-tools/source/browse/trunk/php/), and can also be downloaded in a [ZIP file](http://google-mail-oauth2-tools.googlecode.com/files/oauth2-php-samples-20120905.zip).
+The PHP sample code is available for browsing in the [repository](https://github.com/google/gmail-oauth2-tools/tree/master/php), and can also be downloaded in a [ZIP file](http://google-mail-oauth2-tools.googlecode.com/files/oauth2-php-samples-20120905.zip).
 
 Using this sample code requires that you already have an OAuth 2.0 access token. To authorize an access token from a PHP application, use the [Google APIs Client Library for PHP](http://code.google.com/p/google-api-php-client/wiki/OAuth2). For testing, you can acquire an access token with [oauth2.py](OAuth2DotPyRunThrough.md).
 
