@@ -26,11 +26,11 @@ Enter verification code:
 
 Visit the URL in your browser. You may need to login to Google. Then you should see a request to grant access to your application:
 
-![http://google-mail-oauth2-tools.googlecode.com/files/runthrough-access-request.png](http://google-mail-oauth2-tools.googlecode.com/files/runthrough-access-request.png)
+![Screenshot of "OAuth2 Sample Application is requesting permission to view and manage your mail"](https://github.com/google/gmail-oauth2-tools/wiki/runthrough-access-request.png)
 
 Click the "Allow access" button, and you will be presented a verification code:
 
-![http://google-mail-oauth2-tools.googlecode.com/files/runthrough-access-grant.png](http://google-mail-oauth2-tools.googlecode.com/files/runthrough-access-grant.png)
+![Screenshot of "Please copy this code, switch to your application and paste it there", followed by an alphanumeric code](https://github.com/google/gmail-oauth2-tools/wiki/runthrough-access-grant.png)
 
 Copy that code and paste it in the `oauth2.py` script window, and hit `<Enter>`. `oauth2.py` will respond with a refresh token, temporary access token, and the temporary access token expiration time.
 
